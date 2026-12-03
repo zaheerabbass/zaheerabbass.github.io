@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mehfil-e-Niswan Privacy Policy</title>
-<meta name="description" content="Privacy Policy for the Mehfil-e-Niswan Android app by Zee Aay Studio.">
+<title>Bazm Privacy Policy</title>
+<meta name="description" content="Privacy Policy for the Bazm Android app by Zee Aay Studio.">
 <style>
   :root { --bg: #fbf8f4; --fg: #2b2320; --muted: #6b5d57; --line: #e6ddd5; --accent: #8a3b4f; }
   @media (prefers-color-scheme: dark) {
@@ -28,11 +28,12 @@
 </head>
 <body>
 <main>
-<h1>Mehfil-e-Niswan Privacy Policy</h1>
-<p class="meta">Effective date: 26 November 2026 · Developer: Zee Aay Studio</p>
+<h1>Bazm Privacy Policy</h1>
+<p class="meta">Effective date: 3 December 2026 · Developer: Zee Aay Studio</p>
 
-<p>Mehfil-e-Niswan is an Android app where women and girls share, without their real names, what they are cooking today
-("Aaj kya pakayen?"). This policy explains what information the app and its server keep, why, and for how long.
+<p>Bazm (formerly Mehfil-e-Niswan), listed on Google Play as "Bazm: Khawateen ki mehfil", is an Android app where women and girls talk,
+without their real names, about the day's topics (the first room asks "Aaj kya pakayen?").
+This policy explains what information the app and its server keep, why, and for how long.
 The app is made by <strong>Zee Aay Studio</strong> ("we", "us").</p>
 
 <div class="note">
@@ -40,7 +41,7 @@ The app is made by <strong>Zee Aay Studio</strong> ("we", "us").</p>
 anonymous identity that is created on your phone. Your posts show only the word "Anonymous",
 never your real name, and the app shows nothing that tells other users which posts were written by the same person. Your posts are public to everyone using the app that day,
 and they are kept on our server for 90 days, even after you delete them, so that abuse can be checked.
-The app shows Google AdMob ads, and Google collects some data for those ads, including your device's advertising ID.
+The app can show Google AdMob ads, and Google collects some data for those ads, including your device's advertising ID.
 Ads are based on your interests only if you are 18 or older and choose that in the app.</p>
 </div>
 
@@ -72,19 +73,32 @@ so please read the rest of this policy.</p>
     <tr><td>Reports you make on a post (stored with your anonymous identity and the post writer's anonymous identity; no reason or text)</td><td>Moderation (a post with enough reports is removed)</td><td>90 days, then deleted</td></tr>
     <tr><td>Posts you hide from your own feed</td><td>So they stay hidden for you</td><td>90 days, then deleted</td></tr>
     <tr><td>Moderation records about a post</td><td>To track what was removed and why</td><td>90 days, then deleted</td></tr>
+    <tr><td>Moderator actions (which moderator, which post)</td><td>To keep a record of what moderators removed or stopped</td>
+        <td>90 days, then deleted. A writing stop lasts as long as the anonymous identity.</td></tr>
     <tr><td>People you block (stored as "this identity blocked the writer of that post"; no post text and no name)</td>
         <td>So you keep not seeing that person's posts</td><td>Kept indefinitely</td></tr>
     <tr><td>That you accepted the rules (Qaide), and when</td><td>So you are not asked again before every post</td>
         <td>Kept indefinitely (old identities are not cleaned up)</td></tr>
-    <tr><td>App usage events: that the app was opened, how long a session lasted (a signal about every minute while
+    <tr><td>App usage events: that the app was opened, how long a session lasted (for some users, a signal about every minute while
         the app is open), how many posts you read in a session, and that you tapped Invite, each with the day and
         time. We also record app-performance events (how long the feed took to load, whether it failed), never what
-        you write. No usage event ever contains post text.</td>
-        <td>To understand how the app is used and fix problems</td><td>13 months, then deleted</td></tr>
+        you write. No usage event ever contains post text.
+        For each anonymous identity we also keep the day it first opened the app.</td>
+        <td>To understand how the app is used and fix problems</td>
+        <td>Usage and app-performance events: about 30 days, and never more than 44; after that only daily totals that name no one are kept, for 13 months.
+        The day an identity first opened the app: 13 months.</td></tr>
     <tr><td>Short-term anti-spam records of when you tried to post or block (no text)</td>
         <td>To limit spam and abuse</td><td>About 24 hours, then deleted</td></tr>
+    <tr><td>When a room is closed: for each deleted post that a user wrote in that room, the writer's anonymous identity, the app's send key for the post, the room and the time it was closed (no text)</td>
+        <td>So a phone still trying to send one of those posts cannot post it again, even if the room is reopened</td>
+        <td>90 days from when the room is closed, then deleted</td></tr>
+    <tr><td>When a room is closed: a copy of the moderation records of its posts (no author data)</td>
+        <td>To keep the record of what was removed and why</td>
+        <td>90 days from when the original record was made, then deleted</td></tr>
   </tbody>
 </table>
+<p>When we close a room, its posts and replies, and the reports and hides on them, are deleted from our server at once,
+sooner than the 90 days this policy gives elsewhere.</p>
 <p>Every record above is linked only to your anonymous identity. Usage events use the same anonymous identity as
 your posts. None of these records holds your real name, phone number or email, and the only free text we store is the text
 of the posts themselves. Posts are public: anyone using the app on that day can read them, and they can take a
@@ -107,16 +121,18 @@ accounts one network can create).</p>
 send it:</p>
 <ul>
   <li>your unsent draft and the queue of posts waiting to be sent;</li>
-  <li>a copy of the feed, so it opens quickly and works offline;</li>
+  <li>the list of rooms and a copy of the feed of each room you have opened, so they open quickly and work offline;</li>
   <li>which posts you have already seen;</li>
   <li>your recent emoji and skin-tone choice;</li>
   <li>your ad choice (section 5) and the number of different days on which you have opened the app, which decides when the app asks it.</li>
 </ul>
+<p>When the app finds that a room has been closed, it deletes that room's copy of the feed and its record of the posts you
+have seen there from your phone.</p>
 <p>This data is excluded from Android backups and device-to-device transfer.</p>
 
 <h2>5. Ads (Google AdMob)</h2>
-<p>The app shows one banner ad from Google AdMob at the bottom of the screen.</p>
-<p><strong>Your ad choice.</strong> When you open the app on a third different day, it asks you once how ads should be
+<p>The app can show Google AdMob banner ads in two places: one banner at the bottom of the screen, and a box marked "Ishtihaar" between the posts in a room. We switch each on or off from our server, so you may see both, one or neither. No ad shows on the home screen.</p>
+<p><strong>Your ad choice.</strong> While ads are switched on, the app asks you once, on or after the third different day you open it, how ads should be
 chosen: by your interests, which you may pick only if you are 18 or older, or general ads. We do not check your
 age; you tell us. Your answer is kept only on your phone. It is never sent to us, and the app does not send it to
 Google either: the app only asks Google for one kind of ad or the other. Your answer applies from the next time the app is started. Until you answer, if you close the
@@ -162,7 +178,7 @@ in section 2. Clearing the app's data or uninstalling the app removes everything
 <ul>
   <li><strong>Other users</strong> see your posts as "Anonymous" (section 1), with no name and no other identifier, for the day they were posted.</li>
   <li><strong>Apps you share to:</strong> you can copy or share a post's text to other apps. Shared text carries no name, time or link to the post; sharing adds a line with the app's Google Play link.</li>
-  <li><strong>Our moderators</strong> can see stored posts, reports and moderation records, to deal with abuse.</li>
+  <li><strong>Our moderators</strong> can see stored posts, reports and moderation records, to deal with abuse. A moderator can also remove a post or stop a writer from posting, from a post's menu in the app; the app never shows the moderator who wrote it.</li>
   <li><strong>Service providers:</strong> Supabase (hosting) and Google (ads) process data
       as described above.</li>
   <li><strong>The law:</strong> we may share stored records if the law requires it. We do not hold your name or contact details, except the email address of any message you send us (section 13).</li>
@@ -173,7 +189,7 @@ in section 2. Clearing the app's data or uninstalling the app removes everything
 tables directly; it can only use a small set of server functions that never return who wrote a post.</p>
 
 <h2>11. Age</h2>
-<p>The app is meant for people aged 13 and over. It is not directed at children under 13, and children under 13 should not use it. We do not allow content that sexualises or endangers children: report it in the app ("Delete aur report karein") or write to the contact address in section 13, and we will remove it and report it to the authorities where the law requires. Users under 18 should choose general ads when the app asks (section 5).</p>
+<p>The app is meant for people aged 13 and over. It is not directed at children under 13, and children under 13 should not use it. We do not allow content that sexualises or endangers children: report it in the app (long-press the post, tap the &#8942; menu, then "Report karein") or write to the contact address in section 13, and we will remove it and report it to the authorities where the law requires. Users under 18 should choose general ads when the app asks (section 5).</p>
 
 <h2>12. Changes to this policy</h2>
 <p>If we change this policy, we will update this page and its effective date. A change to how long data is kept
